@@ -1,0 +1,10 @@
+import type { OrderStatus, PaymentMethod, PaymentStatus } from '@/lib/types';
+export const input = 'w-full min-h-11 px-3 py-2 bg-white border border-[#D8CCB6] text-sm text-[#143326]';
+export const btn = 'min-h-11 px-4 bg-[#143326] hover:bg-[#1B4332] text-[#FAF8F3] text-sm font-medium disabled:opacity-60 cursor-pointer';
+export const btnLight = 'min-h-11 px-4 bg-white border border-[#D8CCB6] hover:border-[#143326] text-[#143326] text-sm font-medium disabled:opacity-60 cursor-pointer';
+export const card = 'bg-white border border-[#E5DEC9] p-5';
+export const h1 = 'font-display text-3xl font-semibold text-[#143326]';
+export const STATUS: Record<OrderStatus, string> = { payment_pending: 'Payment बाकी', new: 'नया', confirmed: 'पक्का', packed: 'पैक', shipped: 'भेज दिया', delivered: 'पहुँच गया', cancelled: 'रद्द' };
+export const PAY: Record<PaymentStatus, string> = { unpaid: 'पैसे बाकी', paid: 'पैसे मिले', refunded: 'पैसे वापस' };
+export const METHOD: Record<PaymentMethod, string> = { cod: 'घर पर cash', upi: 'घर पर UPI', online: 'Razorpay' };
+export const when = (iso: string) => new Date(iso).toLocaleString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Kolkata' });
